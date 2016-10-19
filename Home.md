@@ -20,6 +20,10 @@ Next install both, make sure in get MSYS.
 Next Add the tools to your path. Default path is C:\Program Files (x86)\GNU Tools ARM Embedded\4.8 2014q2\bin  and C:\MinGW\msys\1.0\bin
 In most cases you need to have the msys path before %SystemRoot%\system32;%SystemRoot% stuff. 
 
+if you need it srec_cat is here
+http://srecord.sourceforge.net/download.html
+
+
 # Examples
 in the \examples\canary\mqtt_protobuf_demo folder run
 make TARGET=srf06-cc26xx BOARD=canary/cc2650
