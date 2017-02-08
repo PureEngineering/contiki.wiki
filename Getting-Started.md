@@ -7,6 +7,20 @@ To get started, you will need the following hardware and software tools:
 * CC Debugger
 * Micro USB cable
 
-###Environment
+###Software Installation
 
-####GCC
+####GCC ARM Toolchain
+
+#####Windows
+
+Go to https://launchpad.net/gcc-arm-embedded and download the x_win32.exe installer
+
+Add the toolchain to your path
+
+###MSYS
+
+Go to http://www.mingw.org/wiki/msys and follow the installation instructions
+
+Add MSYS to your path
+
+
