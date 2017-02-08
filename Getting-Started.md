@@ -17,7 +17,7 @@ Go to https://launchpad.net/gcc-arm-embedded and download the gcc-arm-none-eabi-
 
 After it is finished downloading, go through the installation instructions and complete the installation.
 
-Now, add the toolchain to your path
+Now, add the toolchain to your path.
 
 ####MSYS
 
