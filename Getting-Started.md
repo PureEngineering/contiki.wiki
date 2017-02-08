@@ -28,4 +28,4 @@ Open cmd and use the following command to add MSYS to your path:
 ####SmartRF Flash Programmer
 
 Go to http://bit.ly/2kt5rJf
-and download the FLash Programmer and Flash Programmer v2
+and download the FLash Programmer and Flash Programmer v2.
