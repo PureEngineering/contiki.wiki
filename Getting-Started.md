@@ -23,7 +23,7 @@ Open cmd and use the following command to add the toolchain to your path:
 
 Go to http://bit.ly/2knVf2n and follow the installation instructions
 
-Add MSYS to your path
+Open cmd and use the following command to add MSYS to your path:
 
 ####SmartRF Flash Programmer
 
