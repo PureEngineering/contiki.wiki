@@ -15,7 +15,7 @@ To get started, you will need the following hardware and software tools:
 
 Go to http://bit.ly/2lpD4cL and download the gcc-arm-none-eabi-x-win32.exe installer.
 
-After it has finished downloading, go through the installation instructions and complete the installation.
+After the installer is finished downloading, go through the installation instructions and complete the installation.
 
 Open cmd and use the following command to add the toolchain to your path: 
 
