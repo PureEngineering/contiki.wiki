@@ -27,5 +27,5 @@ Add MSYS to your path
 
 ####SmartRF Flash Programmer
 
-Go to http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN
+Go to http://bit.ly/2kt5rJf
 and download FLASH-PROGRAMMER-2.
