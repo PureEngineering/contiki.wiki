@@ -15,9 +15,9 @@ To get started, you will need the following hardware and software tools:
 
 Go to https://launchpad.net/gcc-arm-embedded and download the gcc-arm-none-eabi-x-win32.exe installer.
 
-After it is finished downloading, go through the installation instructions and complete the installation.
+After it has finished downloading, go through the installation instructions and complete the installation.
 
-Now, add the toolchain to your path.
+Open cmd and use the following command to add the toolchain to your path: 
 
 ####MSYS
 
