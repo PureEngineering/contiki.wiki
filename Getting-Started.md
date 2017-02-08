@@ -13,7 +13,7 @@ To get started, you will need the following hardware and software tools:
 
 #####Windows
 
-Go to https://launchpad.net/gcc-arm-embedded and download the x_win32.exe installer
+Go to https://launchpad.net/gcc-arm-embedded and download the gcc-arm-none-eabi-x-win32.exe installer
 
 Add the toolchain to your path
 
