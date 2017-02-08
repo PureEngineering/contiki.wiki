@@ -25,4 +25,7 @@ Go to http://www.mingw.org/wiki/msys and follow the installation instructions
 
 Add MSYS to your path
 
+####SmartRF Flash Programmer
 
+Go to http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN
+and download FLASH-PROGRAMMER-2.
