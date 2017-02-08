@@ -17,7 +17,7 @@ Go to https://launchpad.net/gcc-arm-embedded and download the gcc-arm-none-eabi-
 
 Add the toolchain to your path
 
-###MSYS
+####MSYS
 
 Go to http://www.mingw.org/wiki/msys and follow the installation instructions
 
