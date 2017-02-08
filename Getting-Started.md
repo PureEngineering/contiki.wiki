@@ -13,7 +13,7 @@ To get started, you will need the following hardware and software tools:
 
 #####Windows
 
-Go to https://launchpad.net/gcc-arm-embedded and download the gcc-arm-none-eabi-x-win32.exe installer.
+Go to http://bit.ly/2lpD4cL and download the gcc-arm-none-eabi-x-win32.exe installer.
 
 After it has finished downloading, go through the installation instructions and complete the installation.
 
@@ -21,7 +21,7 @@ Open cmd and use the following command to add the toolchain to your path:
 
 ####MSYS
 
-Go to http://www.mingw.org/wiki/msys and follow the installation instructions
+Go to http://bit.ly/2knVf2n and follow the installation instructions
 
 Add MSYS to your path
 
