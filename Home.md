@@ -1,4 +1,4 @@
 Welcome to the Contiki fork for Canary!
 
-This fork adds driver support for the sensors, procotol buffer support for LoRa, 
+This fork adds driver support for the sensors, procotol buffer messages for LoRa, 
 and python scripts to receive data and store it in a database.
