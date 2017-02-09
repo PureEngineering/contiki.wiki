@@ -12,7 +12,15 @@ To get started, you will need the following hardware and software tools:
 
 ####Git
 
-Download the latest [Git] (https://git-scm.com/downloads).
+Download the latest [Git] (https://git-scm.com/downloads) installer.
+
+Once the installer has downloaded, follow the setup wizard to complete the install.
+
+Open Command Prompt or Git Bash and type in the following command:
+```
+git --version
+```
+If you see the version number, git has installed successfully.
 
 ####GNU ARM Toolchain
 
@@ -28,7 +36,7 @@ Open Command Prompt and type in the following command:
 ```
 arm-none-eabi-gcc --version 
 ```
-If it returns the version, then the toolchain installed correctly.
+If it returns the version number, then the toolchain installed correctly.
 
 ####MSYS
 
