@@ -17,7 +17,7 @@ Go to http://bit.ly/2lpD4cL and download the gcc-arm-none-eabi-x-win32.exe insta
 
 After the installer is finished downloading, go through the installation instructions and complete the installation.
 
-Add the path to your environment variable by checking the box during installation or adding C:\Program Files(x86)\GNU Tools ARM Embedded\x\bin 
+Add the path to your environment variable by checking the box during installation. Or, add C:\Program Files(x86)\GNU Tools ARM Embedded\x\bin to your environment variable.
 
 ####MSYS
 
