@@ -27,4 +27,4 @@ Add C:\MinGW\msys\1.0\bin to your environment variable.
 
 ####SmartRF Flash Programmer
 
-Download both [Flash Programmer] (http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN) and [Flash Programmer v2] (http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN).
+Download both [Flash Programmer and Flash Programmer v2] (http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN).
