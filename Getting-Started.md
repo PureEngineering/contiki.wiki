@@ -21,7 +21,7 @@ Add the path to your environment variable by checking the box during installatio
 
 ####MSYS
 
-Go to http://bit.ly/2knVf2n and follow the installation instructions
+Go to http://bit.ly/2knVf2n and follow the installation instructions.
 
 Add C:\MinGW\msys\1.0\bin to your environment variable.
 
