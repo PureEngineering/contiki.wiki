@@ -19,6 +19,9 @@ After the installer is finished downloading, go through the installation instruc
 
 Add the path to your environment variable by checking the box during installation. Or, add C:\Program Files(x86)\GNU Tools ARM Embedded\x\bin to your environment variable.
 
+Open cmd and type in the following command to verify the toolchain installed correctly:
+arm-none-eabi-gcc --version
+
 ####MSYS
 
 Follow these instructions to install [MSYS] (http://www.mingw.org/wiki/msys).
