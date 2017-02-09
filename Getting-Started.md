@@ -7,9 +7,7 @@ To get started, you will need the following hardware and software tools:
 * CC2531 USB Dongle
 * CC Debugger
 * 536-30102B JTAG Adapter
-* Micro USB cable
-* FTDI cable
-* Ribbon Cable
+* Micro USB cable, FTDI cable, Ribbon Cable
 
 ###Software Installation
 
