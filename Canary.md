@@ -17,7 +17,13 @@ make TARGET=srf06-cc26xx BOARD=canary/cc2650
 
 ###Flash
 
-Connect the Canary to your laptop or desktop with the micro usb cable.
+Before you flash, you must connect the Canary to your laptop or desktop.
+
+1. Connect your FTDI cable and Ribbon cable to your JTAG adapter.
+2. Connect the other end of the Ribbon cable to the Canary.
+3. Connect the FTDI cable into your computer.
+
+You are now ready to flash.
 
 Open the SmartRF Flash Programmer v2 and flash the hex file found in the 
 examples/canary/mqtt_protobuf_demo folder.
