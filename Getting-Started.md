@@ -2,11 +2,14 @@ To get started, you will need the following hardware and software tools:
 
 ###Hardware
 
-* Canary or CC2650 SensorTag
+* Canary 
+* CC2650 SensorTag
 * CC2531 USB Dongle
 * CC Debugger
 * 536-30102B JTAG Adapter
 * Micro USB cable
+* FTDI cable
+* Ribbon Cable
 
 ###Software Installation
 
