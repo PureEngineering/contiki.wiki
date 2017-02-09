@@ -6,6 +6,7 @@ git clone https://github.com/PureEngineering/contiki.git
 cd contiki
 git submodule update --init --recursive
 ```
+
 ###Build
 
 cd into the examples/canary/mqtt_protobuf_demo folder and type the following command to build the demo:
