@@ -19,9 +19,7 @@ After the installer is finished downloading, go through the installation instruc
 
 Add the path to your environment variable by checking the box during installation. Or, add C:\Program Files(x86)\GNU Tools ARM Embedded\x\bin to your environment variable.
 
-Open cmd and type in the following command: arm-none-eabi-gcc --version
-
-If it returns the version, then the toolchain installed correctly.
+Open cmd and type in the following command: arm-none-eabi-gcc --version. If it returns the version, then the toolchain installed correctly.
 
 ####MSYS
 
