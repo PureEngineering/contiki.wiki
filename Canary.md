@@ -1,12 +1,11 @@
 ###Clone 
 
-Open Command Prompt and clone this repository using the following command: 
+Open a Command Line Interface and clone this repository using the following commands:
+``` 
 git clone https://github.com/PureEngineering/contiki.git
-
-Next, type in the command: cd contiki
-
-Now, type in the command: git submodule update --init --recursive
-
+cd contiki
+git submodule update --init --recursive
+```
 ###Build
 
 cd into the examples/canary/mqtt_protobuf_demo folder and type the following command to build the demo:
