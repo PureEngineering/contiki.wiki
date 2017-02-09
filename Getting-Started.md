@@ -9,22 +9,26 @@ To get started, you will need the following hardware and software tools:
 
 ###Software Installation
 
-####GCC ARM Toolchain
+####GNU ARM Toolchain
 
 #####Windows
 
-Go to http://bit.ly/2lpD4cL and download the gcc-arm-none-eabi-x-win32.exe installer.
+Download the [gcc-arm-none-eabi-x-win32.exe] (https://launchpad.net/gcc-arm-embedded) installer.
 
 After the installer is finished downloading, go through the installation instructions and complete the installation.
 
 Add the path to your environment variable by checking the box during installation. Or, add C:\Program Files(x86)\GNU Tools ARM Embedded\x\bin to your environment variable.
 
+Open cmd and type in the following command: arm-none-eabi-gcc --version
+
+If it returns the version, then the toolchain installed correctly.
+
 ####MSYS
 
-Go to http://bit.ly/2knVf2n and follow the installation instructions.
+Follow these instructions to install [MSYS] (http://www.mingw.org/wiki/msys).
 
 Add C:\MinGW\msys\1.0\bin to your environment variable.
 
 ####SmartRF Flash Programmer
 
-Go to http://bit.ly/2kt5rJf and download the Flash Programmer and Flash Programmer v2.
+Download both [Flash Programmer and Flash Programmer v2] (http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN).
