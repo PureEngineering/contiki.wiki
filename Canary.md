@@ -8,5 +8,9 @@ Now, type in the command: git submodule update --init --recursive
 
 ###Build
 
+cd into the examples/canary/mqtt_protobuf_demo folder and type the following command to build the demo:
+make TARGET=srf06-cc26xx BOARD=canary/cc2650
 
 ###Flash
+
+Open the SmartRF Flash Programmer v2 and flash the hex file found in the examples/canary/mqtt_protobuf_demo folder
