@@ -21,7 +21,7 @@ Add the path to your environment variable by checking the box during installatio
 
 Open cmd and type in the following command: arm-none-eabi-gcc --version
 
-if it returns the version, then the toolchain installed correctly.
+If it returns the version, then the toolchain installed correctly.
 
 ####MSYS
 
