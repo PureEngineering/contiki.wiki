@@ -10,6 +10,10 @@ To get started, you will need the following hardware and software tools:
 
 ###Software Installation
 
+####Git
+
+Download the latest [Git] (https://git-scm.com/downloads).
+
 ####GNU ARM Toolchain
 
 #####Windows
