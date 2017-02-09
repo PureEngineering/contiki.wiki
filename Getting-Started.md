@@ -23,7 +23,7 @@ Add the path to your environment variable by checking the box during installatio
 
 Go to http://bit.ly/2knVf2n and follow the installation instructions
 
-Open cmd and use the following command to add MSYS to your path:
+Add C:\MinGW\msys\1.0\bin to your environment variable.
 
 ####SmartRF Flash Programmer
 
