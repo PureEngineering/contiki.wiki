@@ -9,8 +9,11 @@ git submodule update --init --recursive
 
 ###Build
 
-cd into the examples/canary/mqtt_protobuf_demo folder and type the following command to build the demo:
+Leave the Command Line open and type in the following commands:
+```
+cd examples/canary/mqtt_protobuf_demo
 make TARGET=srf06-cc26xx BOARD=canary/cc2650
+```
 
 ###Flash
 
