@@ -9,11 +9,11 @@ To get started, you will need the following hardware and software tools:
 
 ###Software Installation
 
-####GCC ARM Toolchain
+####GNU ARM Toolchain
 
 #####Windows
 
-Go to http://bit.ly/2lpD4cL and download the gcc-arm-none-eabi-x-win32.exe installer.
+Download the [gcc-arm-none-eabi-x-win32.exe] (https://launchpad.net/gcc-arm-embedded) installer.
 
 After the installer is finished downloading, go through the installation instructions and complete the installation.
 
