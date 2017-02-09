@@ -1,6 +1,6 @@
 ###Clone 
 
-Open a Command Line Interface and clone this repository using the following commands:
+Open a Command Line Interface and type in the following commands:
 ``` 
 git clone https://github.com/PureEngineering/contiki.git
 cd contiki
