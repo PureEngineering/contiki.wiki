@@ -48,3 +48,11 @@ Add C:\MinGW\msys\1.0\bin to your environment variable.
 ####SmartRF Flash Programmer
 
 Download both [Flash Programmer and Flash Programmer v2] (http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN).
+
+####SRecord
+
+Download and unzip [SRecord] (https://sourceforge.net/projects/srecord/?source=typ_redirect).
+
+Change the folder name to bin and place it in your C:\ directory.
+
+Add C:\bin to your environment variable.
