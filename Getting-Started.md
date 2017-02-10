@@ -53,6 +53,6 @@ Download both [Flash Programmer and Flash Programmer v2] (http://www.ti.com/tool
 
 Download and unzip [SRecord] (https://sourceforge.net/projects/srecord/?source=typ_redirect).
 
-Change the folder name to bin and place it in your C:\ directory.
+Change the unzipped folder name to bin and place it in your C:\ directory.
 
 Add C:\bin to your environment variable.
