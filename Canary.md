@@ -1,4 +1,4 @@
-###Clone 
+### Clone 
 
 Open a Command Line Interface and type in the following commands:
 ``` 
@@ -7,7 +7,7 @@ cd contiki
 git submodule update --init --recursive
 ```
 
-###Build
+### Build
 
 Leave the Command Line open and type in the following commands:
 ```
@@ -15,7 +15,7 @@ cd examples/canary/mqtt_protobuf_demo
 make TARGET=srf06-cc26xx BOARD=canary/cc2650
 ```
 
-###Flash
+### Flash
 
 Before you flash, you must connect the Canary to your laptop or desktop.
 
