@@ -1,6 +1,6 @@
 To get started, you will need the following hardware and software tools:
 
-###Hardware
+### Hardware
 
 * Canary 
 * CC2650 SensorTag
@@ -9,9 +9,9 @@ To get started, you will need the following hardware and software tools:
 * 536-30102B JTAG Adapter
 * Micro USB cable, FTDI cable, Ribbon Cable
 
-###Software Installation
+### Software Installation
 
-####Git
+#### Git
 
 Download the latest [Git] (https://git-scm.com/downloads) installer.
 
@@ -23,9 +23,9 @@ git --version
 ```
 If you see the version number, git has installed successfully.
 
-####GNU ARM Toolchain
+#### GNU ARM Toolchain
 
-#####Windows
+##### Windows
 
 Download the [gcc-arm-none-eabi-x-win32.exe] (https://launchpad.net/gcc-arm-embedded) installer.
 
@@ -39,17 +39,17 @@ arm-none-eabi-gcc --version
 ```
 If it returns the version number, then the toolchain installed correctly.
 
-####MSYS
+#### MSYS
 
 Follow these instructions to install [MSYS] (http://www.mingw.org/wiki/msys).
 
 Add C:\MinGW\msys\1.0\bin to your environment variable.
 
-####SmartRF Flash Programmer
+#### SmartRF Flash Programmer
 
 Download both [Flash Programmer and Flash Programmer v2] (http://www.ti.com/tool/flash-programmer?keyMatch=flash%20programmer%20smartRF&tisearch=Search-EN).
 
-####SRecord
+#### SRecord
 
 Download and unzip [SRecord] (https://sourceforge.net/projects/srecord/?source=typ_redirect).
 
