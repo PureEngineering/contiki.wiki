@@ -1,4 +1,5 @@
-#### Download and run the [instant contiki](http://www.contiki-os.org/start.html#install-instant-contiki) VM.
+If you have not done so already, please download and run Instant Contiki as described in the "Instant Contiki" page.
+
 Password for user "user" is "user."
 Do the following from within the VM:
 #### Install the mqtt broker, bridge-utils, and ncurses
