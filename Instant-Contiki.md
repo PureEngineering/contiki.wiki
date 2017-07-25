@@ -8,4 +8,4 @@ Once the VM is downloaded, please follow the instructions on how to run Instant 
 
 http://www.contiki-os.org/start.html#install-instant-contiki
 
-Now, head over to the following page: Simulating mqtt protobuf motes in Cooja
+Now, head over to the page "Simulating mqtt protobuf motes in Cooja"
